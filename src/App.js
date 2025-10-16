@@ -1,16 +1,16 @@
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import MovieDetails from "./pages/MovieDetails";
 
-import './App.css';
-import Hello from './Hello';
-
-
-   function App() {
+function App() {
   return (
-    <div>
-      <Hello name="Harshitha" />
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/movie/:id" element={<MovieDetails />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
-
- 
 
 export default App;
